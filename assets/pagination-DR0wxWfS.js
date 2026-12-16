@@ -1,0 +1,2 @@
+import{s as e}from"./sort-BZadW3b2.js";async function i(t,a,o){const[r,n]=await Promise.all([t().offset(a).limit(o).toArray(),t().count()]);return{rows:r,total:n}}async function u(t,a,o){const r=e(await t().toArray());return{rows:r.slice(a,a+o),total:r.length}}function c(t,a){return a?t?t.toLowerCase().includes(a.toLowerCase()):!1:!0}export{u as a,c as m,i as p};
+//# sourceMappingURL=pagination-DR0wxWfS.js.map

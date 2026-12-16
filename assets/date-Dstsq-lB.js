@@ -1,0 +1,2 @@
+function s(n,t){const[e,a,r]=n.split("-").map(Number);return new Date(Date.UTC(e,a-1,r+t)).toISOString().slice(0,10)}const c=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];function d(n){const t=/^(\d{4})-(\d{2})-(\d{2})$/.exec(n);if(!t)return n;const e=c[Number(t[2])-1];return e?`${t[3]}-${e}-${t[1].slice(2)}`:n}export{s as a,d as f};
+//# sourceMappingURL=date-Dstsq-lB.js.map
